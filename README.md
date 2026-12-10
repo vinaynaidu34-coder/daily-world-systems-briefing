@@ -1,0 +1,89 @@
+# The World Systems Briefing
+
+A lightweight, responsive, static website for the daily 10–15 minute World Systems Briefing. Built for GitHub Pages: no build step, server, package manager or paid service is required.
+
+## Live site
+
+After GitHub Pages finishes publishing the `main` branch from the repository root, the expected URL is:
+
+`https://vinaynaidu34-coder.github.io/daily-world-systems-briefing/`
+
+## Features
+
+- Responsive editorial-style reading experience for desktop and mobile.
+- Search across report titles, summaries, tags and keywords.
+- Filter editions by the established seven-day editorial themes.
+- Report reader with date, theme, reading-time and provenance labels.
+- Twelve-domain framework and evidence methodology.
+- Static JSON archive; no database or runtime API dependency.
+
+## Project structure
+
+```text
+.
+├── index.html
+├── assets/
+│   ├── app.js
+│   └── styles.css
+├── data/
+│   └── reports.json
+└── README.md
+```
+
+## Add a new edition
+
+Append an object to the `reports` array in `data/reports.json`:
+
+```json
+{
+  "id": "YYYY-MM-DD",
+  "date": "YYYY-MM-DD",
+  "theme": "economics",
+  "themeLabel": "Economics & geopolitics",
+  "title": "Edition headline",
+  "readingTime": 12,
+  "statusLabel": "SOURCE-VERIFIED",
+  "summary": "A concise description of the edition.",
+  "tags": ["trade", "energy", "policy"],
+  "searchTerms": ["additional searchable terms"],
+  "content": "<h3>Executive assessment</h3><p>Report content in HTML.</p>"
+}
+```
+
+Allowed theme keys:
+
+- `economics` — Monday: global economics and geopolitics
+- `technology` — Tuesday: science, engineering and technology
+- `society` — Wednesday: sociology, psychology and civilization
+- `earth` — Thursday: Earth systems, agriculture, food and trade
+- `policy` — Friday: government, intelligence, law and policy
+- `philosophy` — Saturday: philosophy, history, indigenous knowledge and alternative systems
+- `synthesis` — Sunday: weekly synthesis and future scenarios
+
+The reader displays the `content` field as HTML. Only commit trusted, reviewed content to this field. Escape untrusted text and do not insert executable scripts or event-handler attributes.
+
+## Evidence and citation standard
+
+Each edition should distinguish:
+
+1. **Verified** — supported by primary records, official data or corroborated reporting.
+2. **Evidence-based analysis** — reasoned interpretation grounded in evidence.
+3. **Emerging / uncertain** — early findings, forecasts or claims awaiting validation.
+4. **Historical revelation** — declassified records, archival findings and documented oversight disclosures.
+
+For every material claim, include a direct source link, publisher/issuing institution and publication date in the report. Prefer primary sources and original research. For intelligence reporting, distinguish documented operations, allegations and unsupported claims.
+
+The two initial editions are imported from prior conversation reports. Their original in-chat citation identifiers are not portable to GitHub Pages, so they are explicitly marked **IMPORTED DRAFT · VERIFY SOURCES**. Resolve those references to direct public URLs and audit time-sensitive claims before changing their status to source-verified.
+
+## GitHub Pages
+
+The repository is configured for a static site. If Pages is set to deploy from a branch, select:
+
+- Branch: `main`
+- Folder: `/ (root)`
+
+No build command is required. The site loads `data/reports.json` relative to the published root.
+
+## Design notes
+
+The site uses plain HTML, CSS and vanilla JavaScript. Google Fonts are optional; the page falls back to system sans-serif fonts if they are unavailable. All report data is stored in the repository and served as static files.
