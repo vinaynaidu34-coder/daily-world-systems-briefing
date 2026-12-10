@@ -18,6 +18,8 @@ After GitHub Pages finishes publishing the `main` branch from the repository roo
 - Static JSON archive; no database or runtime API dependency.
 - Direct source links with publisher, publication date and evidence classification.
 - A persistent forecast ledger with measurable outcomes and follow-up status.
+- A separate, searchable AI Breakthrough Archive with plain-English explanations, verification status, implications and source trails.
+- A seven-problem Millennium Prize tracker that distinguishes open problems, solution announcements, machine checks and accepted results.
 - GitHub Actions validation on pushes and pull requests.
 
 ## Project structure
@@ -29,7 +31,9 @@ After GitHub Pages finishes publishing the `main` branch from the repository roo
 │   ├── app.js
 │   └── styles.css
 ├── data/
-│   └── reports.json
+│   ├── reports.json
+│   ├── forecast-ledger.json
+│   └── ai-breakthroughs.json
 └── README.md
 ```
 
@@ -71,7 +75,15 @@ Each report includes `sources` (title, publisher, publication date, direct URL a
 
 `data/forecast-ledger.json` stores falsifiable predictions with an origin report, measurable metric, target date, confidence where justified, status, checkpoints and outcome. Preserve original forecast wording and record later assessments rather than silently rewriting history. The reader displays forecasts linked to the selected report.
 
-GitHub Actions runs `scripts/validate-archive.mjs` on pushes and pull requests to check report IDs/dates, source URLs and metadata, forecast IDs, and report-to-forecast references.
+GitHub Actions runs `scripts/validate-archive.mjs` on pushes and pull requests to check report IDs/dates, source URLs and metadata, forecast IDs, report-to-forecast references, AI breakthrough records, source metadata and the seven Millennium Prize entries.
+
+## AI Breakthrough Archive (separate from daily editions)
+
+The AI Breakthrough Archive is an independent section of the site. It has its own search and research-area filters, discovery reader, source trail and Millennium Prize status board. It does not count as a daily briefing edition and does not alter the 12-domain framework.
+
+Add discoveries to `data/ai-breakthroughs.json`. Each record should explain the problem, why it was difficult, what AI contributed, a plain-English interpretation, implications, limitations, verification status and direct sources. Keep claims, machine-checked proofs, independent mathematical review, institutional acceptance and prize awards distinct. Update `updatedAt` when the archive is reviewed. The `millenniumProblems` array must retain all seven original problems and their current evidence-based statuses.
+
+The archive is editorially maintained static data; it does not claim automatic real-time monitoring. New developments should be researched and source-audited before being added.
 
 ## Evidence and citation standard
 
