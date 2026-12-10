@@ -21,8 +21,8 @@ function applyFilters(){state.query=$("#search-input").value.trim().toLowerCase(
 async function init(){
  $("#today-label").textContent=new Date().toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric",year:"numeric"}).toUpperCase();
  try{
-  const response=await fetch("data/reports.json");if(!response.ok)throw new Error("Archive data could not be loaded.");const data=await response.json();
-  state.reports=data.reports.sort((a,b)=>b.date.localeCompare(a.date));$("#edition-count").textContent=String(state.reports.length).padStart(2,"0");
+  const [response,forecastResponse]=await Promise.all([fetch("data/reports.json"),fetch("data/forecast-ledger.json")]);if(!response.ok)throw new Error("Archive data could not be loaded.");const data=await response.json();const forecastData=forecastResponse.ok?await forecastResponse.json():{forecasts:[]};
+  state.forecasts=forecastData.forecasts||[];state.reports=data.reports.sort((a,b)=>b.date.localeCompare(a.date));$("#edition-count").textContent=String(state.reports.length).padStart(2,"0");
   $("#search-input").addEventListener("input",applyFilters);$("#theme-filter").addEventListener("change",applyFilters);
   renderList();if(state.reports[0])selectReport(state.reports[0].id);
  }catch(error){$("#report-list").innerHTML='<div class="no-results">The archive could not be loaded. Check that <code>data/reports.json</code> is published with the site.</div>';console.error(error)}
