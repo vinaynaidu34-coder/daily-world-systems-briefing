@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "editorialNote": "This archive separates demonstrated results from claims, formal machine checks, independent mathematical review, institutional acceptance and real-world deployment. A Lean-checked proof is strong evidence of formal correctness relative to its definitions, dependencies and axioms; it does not by itself mean the Clay Mathematics Institute has awarded a prize or that every mathematical idea has a human-readable exposition.",
+  "discoveries": [
+    {
+      "id": "riemann-hypothesis-2026",
+      "date": "2026-11-20",
+      "title": "Riemann Hypothesis: AI-assisted formal proof announcement",
+      "category": "mathematics",
+      "categoryLabel": "Mathematics",
+      "status": "FORMALLY MACHINE-CHECKED · HUMAN UNDERSTANDING ONGOING",
+      "statusLevel": "caution",
+      "summary": "A Claude-assisted Lean development announced by Levent Alpöge passed extensive independent machine checks. The Clay Institute recognizes the announcement as historic while emphasizing the work still needed for rigorous human understanding and its prize process.",
+      "problem": "The Riemann Hypothesis predicts that every non-trivial zero of the Riemann zeta function lies on a particular vertical line in the complex plane. It is deeply connected to how prime numbers are distributed.",
+      "difficulty": "The hypothesis has resisted proof since 1859. It links subtle properties of a complex function to fine-grained estimates about prime numbers; numerical checks can test many zeros but cannot establish the statement for all of them.",
+      "solution": "On 20 November 2026, Levent Alpöge announced a proof developed with Anthropic's Claude and supplied a formalization in Lean. Independent checks reported that all modules compiled, the theorem depended only on Lean's standard axioms, and independent proof-checking kernels accepted the development. A much shorter Lean version was also checked. A human-readable mathematical exposition remains a work in progress; the Clay Institute says the journey to rigorous human understanding will be arduous.",
+      "plainEnglish": "Think of prime numbers as appearing irregularly along the number line. The hypothesis says that this apparent irregularity is constrained by a precise hidden mathematical structure. A proof would turn that long-standing expectation into a theorem. Lean acts like an extremely strict logic checker: it verifies that each formal step follows from earlier definitions and theorems.",
+      "implications": [
+        "Number theory: stronger control over error terms in estimates of prime distribution and a foundation for further results.",
+        "Mathematics: techniques developed in the proof may transfer to related zeta functions, L-functions and other deep problems.",
+        "Physics: the zeta function has important connections to spectral statistics and quantum-chaos research.",
+        "Cryptography: the result would deepen number-theoretic understanding, but it does not automatically break RSA or reveal encryption keys."
+      ],
+      "limits": "The Clay Mathematics Institute had not declared the prize awarded as of this archive update. Machine verification and independent kernel checks are not the same as a broadly understood, peer-reviewed exposition. Practical cryptographic consequences should not be exaggerated.",
+      "verification": "Independent Lean and kernel checks are reported by mathematician Michael Rubinstein; the Clay Institute acknowledges the announcement and says human understanding remains to be developed. Status: major formally checked proof announcement, institutional prize process not concluded.",
+      "sources": [
+        {
+          "title": "Clay Mathematics Institute — Millennium Prize Problems Update, December 4, 2026",
+          "publisher": "Clay Mathematics Institute",
+          "date": "2026-12-04",
+          "url": "https://www.claymath.org/year_type/2026/",
+          "type": "Institutional status"
+        },
+        {
+          "title": "Alpöge/Claude proof of the Generalized Riemann Hypothesis and verification details",
+          "publisher": "Michael Rubinstein, University of Waterloo",
+          "date": "2026-12-2026",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+          "type": "Independent mathematical verification and exposition"
+        }
+      ],
+      "tags": [
+        "Riemann hypothesis",
+        "prime numbers",
+        "Lean",
+        "Claude",
+        "formal proof",
+        "number theory",
+        "cryptography",
+        "quantum chaos"
+      ]
+    },
+    {
+      "id": "navier-stokes-2026",
+      "date": "2026-09-08",
+      "title": "Navier–Stokes: AI-generated finite-time singularity proof",
+      "category": "mathematics",
+      "categoryLabel": "Mathematics & physics",
+      "status": "SOLUTION ANNOUNCED · CLAY SAYS APPARENTLY SETTLED · REVIEW CONTINUES",
+      "statusLevel": "caution",
+      "summary": "OpenAI reported an analytical proof and Lean formalization showing a smooth, initially resting three-dimensional fluid with a smooth external force can develop a finite-time singularity. Clay described the problem as apparently settled while emphasizing analysis and human understanding.",
+      "problem": "The Navier–Stokes equations describe fluid motion. The Millennium problem asks whether smooth three-dimensional incompressible fluid motion can always remain smooth, or whether a singularity can develop in finite time.",
+      "difficulty": "The equations combine motion, pressure and viscosity in nonlinear ways. Mathematicians can establish broad existence results, but proving that solutions always stay smooth—or constructing a valid breakdown—has resisted decades of work.",
+      "solution": "OpenAI announced on 8 September 2026 that an internal multi-agent AI system produced an analytical construction and a Lean formalization. The announced construction begins with fluid at rest, applies a smooth external force and creates an inward-spiraling, stretching vortex whose velocity becomes unbounded in finite time while total energy remains finite. OpenAI says its agents explored multiple formulations and that formalization took additional work. The Clay Institute's September statement called the problem apparently settled and said the work would be analyzed and interrogated.",
+      "plainEnglish": "Imagine a whirlpool that keeps tightening and stretching. The mathematical construction says the calculated speed can grow without bound in finite time, even though the total energy remains finite. This is a breakdown of the smooth mathematical fluid description—not a claim that real water physically reaches infinite speed.",
+      "implications": [
+        "Fluid mathematics: clarifies a fundamental limit of the continuum equations and may stimulate new analysis of singularity formation.",
+        "Aerospace and engineering: better understanding of model limits can inform turbulence research and numerical simulation, but does not directly make aircraft or pipelines safer.",
+        "Weather and climate: the equations underpin atmospheric and ocean models; the result is foundational, not an immediate forecasting upgrade.",
+        "Biomedical flow: it informs the mathematical foundations used in blood-flow and medical-device modeling, without itself creating a clinical tool."
+      ],
+      "limits": "The construction is a mathematical result under specified forcing conditions. It does not say every fluid flow blows up, nor that physical fluids reach infinite speeds. The Clay review and broader mathematical analysis remain distinct from the AI developer's announcement.",
+      "verification": "OpenAI published an analytical paper and Lean formalization. Clay's September 11 statement said the problem had apparently been settled and that analysis and interrogation of the work were needed. Do not describe this as a Clay prize award.",
+      "sources": [
+        {
+          "title": "On the Navier–Stokes Millennium Prize Problem",
+          "publisher": "OpenAI",
+          "date": "2026-09-08",
+          "url": "https://openai.com/index/navier-stokes-solution/",
+          "type": "Original research announcement and formal proof links"
+        },
+        {
+          "title": "Clay Mathematics Institute — Navier–Stokes announcement and 2026 update",
+          "publisher": "Clay Mathematics Institute",
+          "date": "2026-09-11",
+          "url": "https://www.claymath.org/year_type/2026/",
+          "type": "Institutional assessment"
+        }
+      ],
+      "tags": [
+        "Navier-Stokes",
+        "fluid dynamics",
+        "turbulence",
+        "singularity",
+        "Lean",
+        "AI agents",
+        "aerospace",
+        "weather",
+        "blood flow"
+      ]
+    },
+    {
+      "id": "alphafold-2021",
+      "date": "2021-07-22",
+      "title": "AlphaFold: predicting protein structures at scale",
+      "category": "biology",
+      "categoryLabel": "Biology & medicine",
+      "status": "PUBLISHED · WIDELY USED RESEARCH RESOURCE",
+      "statusLevel": "verified",
+      "summary": "DeepMind's AlphaFold 2 made highly accurate protein-structure prediction practical at scale, accelerating structural biology and opening new avenues for biological research.",
+      "problem": "A protein is a chain of amino acids that folds into a three-dimensional shape. Its shape influences its function. Determining structures experimentally can be slow and resource-intensive.",
+      "difficulty": "The folding process depends on complicated interactions among amino acids and their environment. The number of possible conformations is enormous, and sequence alone does not make the final shape obvious.",
+      "solution": "AlphaFold 2 used deep learning, evolutionary information and structural data to predict protein structures with high accuracy in the CASP14 assessment. DeepMind and EMBL-EBI subsequently made a large database of predictions available to researchers.",
+      "plainEnglish": "Given a protein's molecular recipe, the system learned to predict much of the shape the chain is likely to fold into. It gives biologists a useful structural hypothesis much faster than determining every structure from scratch.",
+      "implications": [
+        "Drug discovery: helps researchers understand potential drug targets and prioritize experiments.",
+        "Disease biology: supports investigation of proteins involved in disease mechanisms.",
+        "Enzyme design: provides structural clues for engineering enzymes used in manufacturing and environmental applications.",
+        "Open science: a large, accessible structure resource lowers barriers for laboratories worldwide."
+      ],
+      "limits": "A predicted static structure is not a complete account of a protein's motion, interactions, chemical modifications or behavior in a living cell. Predictions guide experiments; they do not replace experimental validation or prove a drug will work.",
+      "verification": "Published in Nature and evaluated in the CASP14 protein-structure prediction assessment. The AlphaFold Protein Structure Database provides public predictions.",
+      "sources": [
+        {
+          "title": "Highly accurate protein structure prediction with AlphaFold",
+          "publisher": "Nature",
+          "date": "2021-07-22",
+          "url": "https://www.nature.com/articles/s41586-021-03819-2",
+          "type": "Peer-reviewed research"
+        },
+        {
+          "title": "AlphaFold Protein Structure Database",
+          "publisher": "EMBL-EBI",
+          "date": "Ongoing resource",
+          "url": "https://alphafold.ebi.ac.uk/",
+          "type": "Research database"
+        }
+      ],
+      "tags": [
+        "AlphaFold",
+        "proteins",
+        "biology",
+        "drug discovery",
+        "enzymes",
+        "DeepMind",
+        "structural biology"
+      ]
+    },
+    {
+      "id": "alphatensor-2022",
+      "date": "2022-10-05",
+      "title": "AlphaTensor: discovering new matrix-multiplication algorithms",
+      "category": "computing",
+      "categoryLabel": "Computing & mathematics",
+      "status": "PUBLISHED · ALGORITHMS MATHEMATICALLY VERIFIED",
+      "statusLevel": "verified",
+      "summary": "A reinforcement-learning system searched for more efficient ways to multiply matrices and discovered algorithms that improved known operation counts for particular mathematical settings.",
+      "problem": "Matrix multiplication is a core operation in scientific computing, graphics and machine learning. Researchers seek algorithms that perform the same calculation with fewer operations.",
+      "difficulty": "The space of possible algorithms is vast. A candidate must be mathematically correct and efficient for the relevant matrix sizes, arithmetic and hardware.",
+      "solution": "AlphaTensor framed algorithm discovery as a game and used reinforcement learning to search for decompositions of matrix multiplication. It found new algorithms, including improvements for specific finite-field matrix sizes, and explored practical performance on hardware.",
+      "plainEnglish": "It searched for shorter recipes to produce exactly the same matrix-multiplication answer. The best recipe depends on the size of the matrices and the computer doing the work.",
+      "implications": [
+        "AI training and inference: more efficient matrix operations can reduce computation in some workloads.",
+        "Scientific simulation: algorithmic improvements may speed up numerical workloads.",
+        "Hardware-aware computing: the best mathematical algorithm can depend on the processor and memory system.",
+        "Research method: AI can search for algorithms, not merely apply algorithms humans already wrote."
+      ],
+      "limits": "An improvement for one matrix size or arithmetic system does not make all matrix multiplication faster. Real-world gains depend on hardware, implementation overhead and workload.",
+      "verification": "Published in Nature. The paper reports mathematically correct algorithms and benchmarks specific to tested settings.",
+      "sources": [
+        {
+          "title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+          "publisher": "Nature",
+          "date": "2022-10-05",
+          "url": "https://www.nature.com/articles/s41586-022-05172-4",
+          "type": "Peer-reviewed research"
+        }
+      ],
+      "tags": [
+        "AlphaTensor",
+        "matrix multiplication",
+        "algorithms",
+        "reinforcement learning",
+        "computing",
+        "DeepMind"
+      ]
+    },
+    {
+      "id": "funsearch-2023",
+      "date": "2023-12-14",
+      "title": "FunSearch: AI-generated mathematical constructions",
+      "category": "mathematics",
+      "categoryLabel": "Mathematics & optimization",
+      "status": "PUBLISHED · CANDIDATE SOLUTIONS MACHINE-EVALUATED",
+      "statusLevel": "verified",
+      "summary": "FunSearch paired a language model with an automated evaluator to discover new constructions for the cap-set problem and improved heuristics for online bin packing.",
+      "problem": "In combinatorics, the cap-set problem asks how large a subset of a high-dimensional grid can be while avoiding certain three-point arithmetic progressions. In computing, online bin packing asks how to place arriving objects into limited-capacity containers efficiently.",
+      "difficulty": "The search space is enormous, and useful mathematical constructions are difficult to invent. Generated ideas need a reliable evaluator to reject invalid candidates.",
+      "solution": "FunSearch iteratively generated computer programs with a language model, evaluated them automatically and fed promising candidates back into the search. It produced improved constructions for cap sets and algorithms for bin packing.",
+      "plainEnglish": "One AI proposes mathematical recipes; a separate evaluator tests them. The system keeps and mutates the better ideas, much like an evolutionary search guided by a strict scorekeeper.",
+      "implications": [
+        "Optimization: related approaches may help scheduling, packing, routing and allocation problems.",
+        "Mathematics: it demonstrates a workflow for finding new constructions that can be inspected and verified.",
+        "Operations: better packing heuristics can reduce wasted space and resources in some settings.",
+        "Scientific discovery: language models can contribute candidate programs while exact evaluators enforce correctness."
+      ],
+      "limits": "The method does not automatically solve the cap-set problem completely or prove optimality. Results are specific improvements and constructions, not a general-purpose oracle for mathematics.",
+      "verification": "Published in Nature; generated programs were evaluated by problem-specific automated scoring functions.",
+      "sources": [
+        {
+          "title": "Mathematical discoveries from program search with large language models",
+          "publisher": "Nature",
+          "date": "2023-12-14",
+          "url": "https://www.nature.com/articles/s41586-023-06924-6",
+          "type": "Peer-reviewed research"
+        }
+      ],
+      "tags": [
+        "FunSearch",
+        "combinatorics",
+        "cap set",
+        "bin packing",
+        "optimization",
+        "language models",
+        "mathematics"
+      ]
+    },
+    {
+      "id": "alphadev-2023",
+      "date": "2023-06-07",
+      "title": "AlphaDev: discovering faster low-level sorting routines",
+      "category": "computing",
+      "categoryLabel": "Computing & software",
+      "status": "PUBLISHED · CONTRIBUTIONS INCORPORATED INTO LLVM LIBC++",
+      "statusLevel": "verified",
+      "summary": "DeepMind used reinforcement learning to discover improved low-level sorting sequences; some routines were incorporated into the LLVM libc++ standard library.",
+      "problem": "Sorting small sequences of values is a basic operation used throughout software. Mature routines are difficult to improve because they are already highly optimized.",
+      "difficulty": "At the machine-instruction level, a tiny change can affect correctness, branches and processor performance. The search must find short programs that are both correct and faster in real benchmarks.",
+      "solution": "AlphaDev treated assembly-level instruction sequences as a search problem and used reinforcement learning to find routines that beat existing implementations in selected cases. The work was integrated into LLVM libc++.",
+      "plainEnglish": "AI found a shorter sequence of tiny computer instructions for certain sorting tasks. When common software performs these tasks repeatedly, a small improvement can add up.",
+      "implications": [
+        "Software infrastructure: improvements in widely used libraries can benefit many applications without each developer changing their code.",
+        "Computing efficiency: faster routines may reduce execution time and energy for workloads that use them often.",
+        "Algorithm discovery: AI can optimize at the level of machine instructions, not just high-level source code.",
+        "Engineering practice: discoveries still need correctness testing and hardware-specific benchmarking."
+      ],
+      "limits": "Reported speedups apply to particular sequence lengths and tested implementations. It is not a 70% speedup for all sorting, all software or all computers.",
+      "verification": "Published in Nature; the paper documents integration into LLVM libc++.",
+      "sources": [
+        {
+          "title": "Discovering faster sorting algorithms using deep reinforcement learning",
+          "publisher": "Nature",
+          "date": "2023-06-07",
+          "url": "https://www.nature.com/articles/s41586-023-06004-9",
+          "type": "Peer-reviewed research"
+        },
+        {
+          "title": "LLVM libc++",
+          "publisher": "LLVM Project",
+          "date": "Ongoing software project",
+          "url": "https://libcxx.llvm.org/",
+          "type": "Software implementation"
+        }
+      ],
+      "tags": [
+        "AlphaDev",
+        "sorting",
+        "LLVM",
+        "software",
+        "algorithms",
+        "reinforcement learning",
+        "computing"
+      ]
+    }
+  ],
+  "millenniumProblems": [
+    {
+      "name": "P versus NP",
+      "question": "If a proposed answer can be checked quickly, can an answer always be found quickly?",
+      "status": "OPEN",
+      "statusLevel": "open",
+      "implications": "A resolution would reshape complexity theory and our understanding of optimization, automated reasoning and cryptographic assumptions. It would not automatically make every hard practical problem easy."
+    },
+    {
+      "name": "Riemann Hypothesis",
+      "question": "Do all non-trivial zeros of the Riemann zeta function lie on the critical line?",
+      "status": "AI-ASSISTED FORMAL PROOF ANNOUNCED; HUMAN UNDERSTANDING / CLAY PROCESS CONTINUES",
+      "statusLevel": "caution",
+      "implications": "Prime-number distribution, analytic number theory, related L-functions and connections to mathematical physics."
+    },
+    {
+      "name": "Navier–Stokes existence and smoothness",
+      "question": "Do smooth three-dimensional incompressible fluid equations always remain smooth, or can singularities form?",
+      "status": "AI-GENERATED SOLUTION ANNOUNCED; CLAY SAYS APPARENTLY SETTLED; REVIEW CONTINUES",
+      "statusLevel": "caution",
+      "implications": "Foundations of fluid dynamics, turbulence analysis and the mathematical limits of continuum models."
+    },
+    {
+      "name": "Hodge Conjecture",
+      "question": "Which topological features of certain geometric spaces can be represented by algebraic cycles?",
+      "status": "OPEN",
+      "statusLevel": "open",
+      "implications": "Algebraic geometry, topology and mathematical structures used in parts of theoretical physics."
+    },
+    {
+      "name": "Birch and Swinnerton-Dyer Conjecture",
+      "question": "How is the number of rational solutions on an elliptic curve connected to the behavior of its L-function?",
+      "status": "OPEN",
+      "statusLevel": "open",
+      "implications": "Deep advances in number theory and arithmetic geometry; potential relevance to cryptographic mathematics should be treated carefully."
+    },
+    {
+      "name": "Yang–Mills existence and mass gap",
+      "question": "Can quantum Yang–Mills theory be rigorously constructed and shown to have a positive mass gap?",
+      "status": "OPEN",
+      "statusLevel": "open",
+      "implications": "Mathematical foundations of quantum field theory and our understanding of fundamental forces."
+    },
+    {
+      "name": "Poincaré Conjecture",
+      "question": "Is every closed, simply connected three-dimensional manifold topologically equivalent to the three-dimensional sphere?",
+      "status": "SOLVED BY GRIGORI PERELMAN (2002–2003)",
+      "statusLevel": "solved",
+      "implications": "A landmark in topology and geometric analysis; the proof introduced methods with influence well beyond the original question."
+    }
+  ]
+}
