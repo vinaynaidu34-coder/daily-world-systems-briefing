@@ -16,6 +16,9 @@ After GitHub Pages finishes publishing the `main` branch from the repository roo
 - Report reader with date, theme, reading-time and provenance labels.
 - Twelve-domain framework and evidence methodology.
 - Static JSON archive; no database or runtime API dependency.
+- Direct source links with publisher, publication date and evidence classification.
+- A persistent forecast ledger with measurable outcomes and follow-up status.
+- GitHub Actions validation on pushes and pull requests.
 
 ## Project structure
 
@@ -61,6 +64,14 @@ Allowed theme keys:
 - `synthesis` — Sunday: weekly synthesis and future scenarios
 
 The reader displays the `content` field as HTML. Only commit trusted, reviewed content to this field. Escape untrusted text and do not insert executable scripts or event-handler attributes.
+
+## Report data and forecast tracking
+
+Each report includes `sources` (title, publisher, publication date, direct URL and evidence type) and `forecastIds`. Keep unverified imported editions clearly labelled as drafts; an empty `sources` array does not imply that their claims have been verified. New editions should not use `SOURCE-VERIFIED` unless all material claims have been audited against direct sources.
+
+`data/forecast-ledger.json` stores falsifiable predictions with an origin report, measurable metric, target date, confidence where justified, status, checkpoints and outcome. Preserve original forecast wording and record later assessments rather than silently rewriting history. The reader displays forecasts linked to the selected report.
+
+GitHub Actions runs `scripts/validate-archive.mjs` on pushes and pull requests to check report IDs/dates, source URLs and metadata, forecast IDs, and report-to-forecast references.
 
 ## Evidence and citation standard
 
