@@ -31,3 +31,37 @@ async function init(){
  }catch(error){$("#report-list").innerHTML='<div class="no-results">The archive could not be loaded. Check that <code>data/reports.json</code> is published with the site.</div>';console.error(error)}
 }
 init();
+
+const breakthroughState={items:[],millennium:[],activeId:null,query:"",category:"all"};
+function breakthroughSearchable(item){return [item.title,item.summary,item.problem,item.plainEnglish,item.categoryLabel,...(item.tags||[]),...(item.implications||[])].join(" ").toLowerCase()}
+function renderBreakthroughList(){
+ const matches=breakthroughState.items.filter(item=>(breakthroughState.category==="all"||item.category===breakthroughState.category)&&(!breakthroughState.query||breakthroughSearchable(item).includes(breakthroughState.query)));
+ const list=$("#breakthrough-list");
+ if(!matches.length){list.innerHTML='<div class="no-results">No discoveries match this search. Try another term or research area.</div>';return}
+ list.innerHTML=matches.map(item=>`<button class="breakthrough-card ${item.id===breakthroughState.activeId?"selected":""}" data-breakthrough-id="${escapeHtml(item.id)}" type="button"><div class="breakthrough-card-top"><span>${escapeHtml(item.date.slice(0,4))}</span><span class="breakthrough-category">${escapeHtml(item.categoryLabel)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary)}</p><span class="breakthrough-status ${escapeHtml(item.statusLevel)}">${escapeHtml(item.status)}</span></button>`).join("");
+ list.querySelectorAll("[data-breakthrough-id]").forEach(button=>button.addEventListener("click",()=>selectBreakthrough(button.dataset.breakthroughId)));
+}
+function selectBreakthrough(id){
+ const item=breakthroughState.items.find(entry=>entry.id===id);if(!item)return;
+ breakthroughState.activeId=id;renderBreakthroughList();
+ const implications=(item.implications||[]).map(text=>`<li>${escapeHtml(text)}</li>`).join("");
+ const sources=(item.sources||[]).map(source=>`<li><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.title)}</a><span>${escapeHtml(source.publisher)} · ${escapeHtml(source.date)} · ${escapeHtml(source.type)}</span></li>`).join("");
+ $("#breakthrough-reader").innerHTML=`<header class="breakthrough-reader-header"><div class="reader-kicker">${escapeHtml(item.categoryLabel)} · ${escapeHtml(item.date)}</div><h2>${escapeHtml(item.title)}</h2><p class="reader-deck">${escapeHtml(item.summary)}</p><span class="breakthrough-status ${escapeHtml(item.statusLevel)}">${escapeHtml(item.status)}</span></header><div class="breakthrough-body"><h3>The problem</h3><p>${escapeHtml(item.problem)}</p><h3>Why it was difficult</h3><p>${escapeHtml(item.difficulty)}</p><h3>What AI contributed</h3><p>${escapeHtml(item.solution)}</p><div class="plain-english"><b>IN PLAIN ENGLISH</b><p>${escapeHtml(item.plainEnglish)}</p></div><h3>Why it matters</h3><ul>${implications}</ul><h3>What remains uncertain</h3><p>${escapeHtml(item.limits)}</p><h3>Verification status</h3><p>${escapeHtml(item.verification)}</p><section class="breakthrough-sources"><h3>Primary sources & further reading</h3><ul>${sources}</ul></section></div>`;
+ if(window.matchMedia("(max-width:720px)").matches)$("#breakthrough-reader").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function renderMillennium(){
+ const grid=$("#millennium-grid");
+ grid.innerHTML=breakthroughState.millennium.map(problem=>`<article class="millennium-card"><div class="millennium-card-top"><h4>${escapeHtml(problem.name)}</h4><span class="millennium-status ${escapeHtml(problem.statusLevel)}">${escapeHtml(problem.status)}</span></div><p>${escapeHtml(problem.question)}</p><small><strong>Why it matters:</strong> ${escapeHtml(problem.implications)}</small></article>`).join("");
+}
+async function initBreakthroughArchive(){
+ const list=$("#breakthrough-list");if(!list)return;
+ try{
+  const response=await fetch("data/ai-breakthroughs.json");if(!response.ok)throw new Error("Breakthrough data could not be loaded.");
+  const data=await response.json();breakthroughState.items=(data.discoveries||[]).sort((a,b)=>b.date.localeCompare(a.date));breakthroughState.millennium=data.millenniumProblems||[];
+  $("#breakthrough-count").textContent=String(breakthroughState.items.length).padStart(2,"0");$("#breakthrough-updated").textContent="Archive data last reviewed: "+(data.updatedAt||"date not supplied")+" · "+(data.editorialNote||"");
+  $("#breakthrough-search").addEventListener("input",()=>{breakthroughState.query=$("#breakthrough-search").value.trim().toLowerCase();const matches=breakthroughState.items.filter(item=>(breakthroughState.category==="all"||item.category===breakthroughState.category)&&(!breakthroughState.query||breakthroughSearchable(item).includes(breakthroughState.query)));if(!matches.some(item=>item.id===breakthroughState.activeId))breakthroughState.activeId=matches[0]?.id||null;renderBreakthroughList();if(breakthroughState.activeId)selectBreakthrough(breakthroughState.activeId);else $("#breakthrough-reader").innerHTML='<div class="breakthrough-empty"><h3>No matching discoveries.</h3><p>Adjust your search or research-area filter.</p></div>'});
+  $("#breakthrough-filter").addEventListener("change",()=>{breakthroughState.category=$("#breakthrough-filter").value;const matches=breakthroughState.items.filter(item=>(breakthroughState.category==="all"||item.category===breakthroughState.category)&&(!breakthroughState.query||breakthroughSearchable(item).includes(breakthroughState.query)));if(!matches.some(item=>item.id===breakthroughState.activeId))breakthroughState.activeId=matches[0]?.id||null;renderBreakthroughList();if(breakthroughState.activeId)selectBreakthrough(breakthroughState.activeId);else $("#breakthrough-reader").innerHTML='<div class="breakthrough-empty"><h3>No matching discoveries.</h3><p>Adjust your search or research-area filter.</p></div>'});
+  renderBreakthroughList();renderMillennium();if(breakthroughState.items[0])selectBreakthrough(breakthroughState.items[0].id);
+ }catch(error){list.innerHTML='<div class="no-results">The AI Breakthrough Archive could not be loaded. Check that <code>data/ai-breakthroughs.json</code> is published.</div>';console.error(error)}
+}
+initBreakthroughArchive();
