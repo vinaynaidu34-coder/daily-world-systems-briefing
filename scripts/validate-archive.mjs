@@ -5,9 +5,9 @@ const fail=message=>{console.error("ARCHIVE VALIDATION FAILED:",message);process
 const ids=new Set();
 for(const r of reports.reports||[]){
  if(!r.id||ids.has(r.id))fail("Missing or duplicate report id: "+r.id);ids.add(r.id);
- if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(r.date||""))fail("Invalid report date: "+r.id);
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date||""))fail("Invalid report date: "+r.id);
  if(!Array.isArray(r.sources))fail("Report must include sources array: "+r.id);
- for(const s of r.sources||[]){if(!/^https?:\\/\\//i.test(s.url||""))fail("Source URL must be http(s): "+r.id);if(!s.title||!s.publisher||!s.publishedAt)fail("Source requires title, publisher and publishedAt: "+r.id)}
+ for(const s of r.sources||[]){if(!/^https?:\/\//i.test(s.url||""))fail("Source URL must be http(s): "+r.id);if(!s.title||!s.publisher||!s.publishedAt)fail("Source requires title, publisher and publishedAt: "+r.id)}
  if(!Array.isArray(r.forecastIds))fail("Report must include forecastIds array: "+r.id);
 }
 const forecastIds=new Set();
