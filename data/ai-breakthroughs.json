@@ -35,7 +35,7 @@
         {
           "title": "Alpöge/Claude proof of the Generalized Riemann Hypothesis and verification details",
           "publisher": "Michael Rubinstein, University of Waterloo",
-          "date": "2026-12-2026",
+          "date": "2026-11-21",
           "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
           "type": "Independent mathematical verification and exposition"
         }
@@ -71,7 +71,7 @@
         "Biomedical flow: it informs the mathematical foundations used in blood-flow and medical-device modeling, without itself creating a clinical tool."
       ],
       "limits": "The construction is a mathematical result under specified forcing conditions. It does not say every fluid flow blows up, nor that physical fluids reach infinite speeds. The Clay review and broader mathematical analysis remain distinct from the AI developer's announcement.",
-      "verification": "OpenAI published an analytical paper and Lean formalization. Clay's September 11 statement said the problem had apparently been settled and that analysis and interrogation of the work were needed. Do not describe this as a Clay prize award.",
+      "verification": "OpenAI published an analytical paper and Lean formalization. Clay's September 11 statement said the problem had apparently been settled and that analysis and interrogation of the work were needed. No Clay prize award is recorded.",
       "sources": [
         {
           "title": "On the Navier–Stokes Millennium Prize Problem",
