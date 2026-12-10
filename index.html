@@ -20,6 +20,7 @@
       </a>
       <nav class="top-nav" aria-label="Main navigation">
         <a class="active" href="#latest">Briefings</a>
+        <a href="#breakthroughs">AI Breakthroughs</a>
         <a href="#framework">Framework</a>
         <a href="#methodology">Methodology</a>
       </nav>
@@ -67,6 +68,28 @@
             <div class="reader-empty"><span class="reader-icon">◎</span><div class="eyebrow">SELECT AN EDITION</div><h3>Your world,<br>in context.</h3><p>Choose a briefing to explore the developments, causal connections and practical implications behind the news.</p></div>
           </article>
         </div>
+      </section>
+
+
+      <section class="section breakthrough-section" id="breakthroughs">
+        <div class="section-heading">
+          <div><div class="eyebrow">INDEPENDENT RESEARCH COLLECTION</div><h2>AI Breakthrough Archive<span class="accent-dot">.</span></h2><p>Discoveries, mathematical proofs and scientific advances — explained in plain English, with verification and real-world implications.</p></div>
+          <div class="archive-tools breakthrough-tools">
+            <label class="searchbox"><span>⌕</span><input id="breakthrough-search" type="search" placeholder="Search discoveries, fields, implications…" aria-label="Search AI breakthroughs"></label>
+            <select id="breakthrough-filter" aria-label="Filter AI breakthroughs"><option value="all">All research areas</option><option value="mathematics">Mathematics</option><option value="biology">Biology & medicine</option><option value="computing">Computing & engineering</option></select>
+          </div>
+        </div>
+        <div class="breakthrough-intro"><div><span class="breakthrough-count" id="breakthrough-count">—</span><span> curated discoveries</span></div><p>Separate from the daily briefing. Each entry distinguishes a demonstrated result from a proof announcement, formal verification and institutional acceptance.</p></div>
+        <div class="breakthrough-layout">
+          <div class="breakthrough-list" id="breakthrough-list" aria-live="polite"><div class="loading-state">Loading the AI breakthrough archive…</div></div>
+          <article class="breakthrough-reader" id="breakthrough-reader" aria-live="polite"><div class="breakthrough-empty"><span class="reader-icon">✳</span><div class="eyebrow">SELECT A DISCOVERY</div><h3>What was once<br>out of reach?</h3><p>Choose a discovery to understand the problem, the AI contribution, what has actually been verified and what may become possible next.</p></div></article>
+        </div>
+        <section class="millennium-panel" aria-labelledby="millennium-heading">
+          <div class="eyebrow">MATHEMATICAL FRONTIER TRACKER</div><h3 id="millennium-heading">The seven Millennium Prize Problems</h3>
+          <p class="millennium-deck">A living status board. “Solved,” “proof announced,” “machine-checked” and “prize awarded” are deliberately treated as different states.</p>
+          <div class="millennium-grid" id="millennium-grid"><div class="loading-state">Loading problem status…</div></div>
+          <p class="archive-updated" id="breakthrough-updated"></p>
+        </section>
       </section>
 
       <section class="section framework-section" id="framework">
