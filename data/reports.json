@@ -1,7 +1,101 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "reports": [
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "theme": "policy",
+      "themeLabel": "Government, economics & Earth systems",
+      "title": "Inflation, energy security and a powerful Pacific climate signal",
+      "readingTime": 13,
+      "statusLabel": "PARTIALLY VERIFIED",
+      "summary": "A Friday systems briefing on the Fed's rate increase, November US inflation, oil supply disruptions, global food prices and a strong El Niño expected to persist into early 2027.",
+      "tags": [
+        "Federal Reserve",
+        "CPI",
+        "inflation",
+        "oil",
+        "energy security",
+        "El Niño",
+        "NOAA",
+        "WMO",
+        "FAO",
+        "food prices",
+        "supply chains",
+        "climate resilience"
+      ],
+      "searchTerms": [
+        "US November 2026 CPI",
+        "December 2026 Federal Reserve rate hike",
+        "IEA December 2026 oil supply",
+        "El Niño NOAA December 10 2026",
+        "FAO November 2026 food price index",
+        "PPI December 15"
+      ],
+      "content": "\n<div class=\"callout caution\"><span class=\"tag\">Evidence status · partially verified</span><p>This edition is grounded in current official releases from NOAA, WMO, BLS, the Federal Reserve, IEA and FAO. It is not a comprehensive global-news scan: rapidly changing conflict, intelligence, court and technology developments were not independently established from primary records in this run. Interpret market projections as forecasts, not observed outcomes.</p></div>\n<h3>Executive assessment</h3><p>Three systems are moving in different directions: the Pacific climate system is entering an unusually strong El Niño; US inflation has eased on a one-month headline measure but remains elevated year over year; and oil supply has contracted sharply amid infrastructure and maritime attacks even as benchmark prices weakened from their prior highs. The common lesson is that headline indicators can obscure physical and distributional stress. A lower monthly CPI reading does not mean the cost of living is falling broadly; lower oil prices do not mean supply risk has disappeared; and a global climate signal does not translate uniformly into local weather.</p>\n<h3>Top developments</h3>\n<h4>1. US inflation: monthly relief, persistent annual pressure</h4><p><strong>VERIFIED FACT:</strong> BLS reported that the all-items CPI fell 0.1% seasonally adjusted in November 2026, following increases in September and October. Over twelve months, CPI was up 3.7%. Core CPI rose 0.2% in November and 2.9% over the year. Gasoline fell 8.6% in the month, while food at home rose 0.6% and shelter rose 0.4%. <a href=\"https://www.bls.gov/news.release/archives/cpi_12102026.htm\">BLS, 10 Dec 2026</a>.</p><p><strong>EVIDENCE-BASED ANALYSIS:</strong> The monthly decline was heavily influenced by energy commodities, particularly gasoline. It should not be read as a generalized decline in household expenses: groceries, shelter and many services continued to rise. For household budgeting, separate volatile fuel costs from recurring shelter, food, insurance and healthcare expenses.</p>\n<h4>2. Federal Reserve raises rates</h4><p><strong>VERIFIED FACT:</strong> On 9 December, the FOMC voted 12–0 to raise the federal funds target range by 0.25 percentage point to 4.00–4.25%. Its statement described activity as expanding at a strong pace, productivity growth as strong and inflation as elevated. <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\">Federal Reserve, 9 Dec 2026</a>.</p><p><strong>EVIDENCE-BASED ANALYSIS:</strong> The hike tightens the price of short-term money. Transmission to mortgages, auto loans, credit cards and business investment is neither instantaneous nor one-for-one; market rates also reflect expectations about future policy and risk. The Fed's stated view that productivity and capital investment are robust is not proof that gains are evenly distributed across workers or regions.</p>\n<h4>3. Oil supply contracts despite softer benchmark prices</h4><p><strong>VERIFIED FACT:</strong> The IEA's 11 December report estimates global oil supply fell 2.3 million barrels per day month over month in November to 103.1 mb/d, with attacks on energy infrastructure in the Middle East and Russia contributing. The report says demand is projected to contract 2.7 mb/d in the fourth quarter and for 2026 as a whole, and anticipates a 2.2 mb/d rebound in 2027. It also describes North Sea Dated crude averaging $95/bbl in November after falling $30/bbl, with early-December prices rising toward $100 before Brent futures moved below $90. <a href=\"https://www.iea.org/reports/oil-market-report-december-2026\">IEA, 11 Dec 2026</a>.</p><p><strong>INTERPRETATION:</strong> A supply shock and weak demand can coexist. Price movements reflect both physical availability and expectations about consumption, inventories and future disruption. Monitor actual export/loadings, refinery utilization, shipping insurance and inventories rather than treating a single benchmark price as a complete measure of energy security. Oil and gas feed into transport, petrochemicals, fertilizer and logistics, so disruptions can propagate into food and manufactured goods with lags.</p>\n<h4>4. Strong El Niño likely to persist into early 2027</h4><p><strong>VERIFIED FACT:</strong> NOAA's 10 December diagnostic reports an El Niño Advisory and says a strong-to-very-strong event is likely through January–March 2027, with a greater than 81% chance. Its November Niño-3.4 index was +2.3°C. WMO's 3 December seasonal update expects El Niño to peak around December–January and continue influencing climate beyond its peak. <a href=\"https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml\">NOAA, 10 Dec 2026</a>; <a href=\"https://public.wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027\">WMO, 3 Dec 2026</a>.</p><p><strong>EVIDENCE-BASED ANALYSIS:</strong> El Niño changes the probability distribution of rainfall and temperature; it does not dictate weather at a particular farm, city or property. Agricultural exposure depends on crop calendars, irrigation, soil moisture, reservoirs, heat stress and local infrastructure. For Florida, avoid simplistic assumptions that El Niño means a particular local storm outcome. Use NOAA seasonal outlooks and site-specific flood, drainage and water assessments.</p>\n<h4>5. International food prices: global indices versus household baskets</h4><p><strong>VERIFIED FACT:</strong> FAO's 4 December release reports that the Food Price Index declined further in November, led by lower sugar and cereal price indices. The index tracks international prices for a basket of traded food commodities; it is not a direct measure of retail food bills in any one country. <a href=\"https://www.fao.org/worldfoodsituation/foodpricesindex\">FAO, 4 Dec 2026</a>.</p><p><strong>ANALYSIS:</strong> Retail prices reflect processing, wages, rent, energy, packaging, transport, currency movements, contracts and margins as well as commodity prices. BLS's November US food-at-home increase of 0.6% alongside a lower FAO global index illustrates why global commodity relief may not quickly reach consumers.</p>\n<h3>Earth watch</h3><p>The El Niño event is the dominant Earth-system signal in today's evidence set. NOAA reports a Niño-3.4 anomaly of +2.3°C for November, while WMO forecasts an exceptionally warm tropical Pacific and substantial regional rainfall shifts. These conditions can affect crop yields, fisheries, hydropower, water availability, wildfire conditions and heat-related health risks. The pathway is conditional: ocean-atmosphere forcing → regional weather probabilities → soil moisture and water storage → agricultural output and energy supply → trade flows, food prices and public budgets.</p><p>For land planning, the operational lesson is to evaluate water retention, infiltration, drainage, soil organic matter, perennial vegetation, shade, biodiversity and redundant water sources using local ecological and hydrological data. A global ENSO phase is context, not a substitute for site assessment.</p>\n<h3>Power, policy and intelligence</h3><p>The Federal Reserve's 9 December decision is a documented policy action. Its statement emphasizes elevated inflation and robust activity; the policy question is how restrictive financial conditions should be when headline monthly inflation is negative but annual inflation remains 3.7%. The next important US inflation release is not immediate: BLS lists November PPI for 15 December and November import/export prices for 17 December. <a href=\"https://www.bls.gov/schedule/2026/12_sched_list.htm\">BLS release calendar, updated 7 Dec 2026</a>.</p><p>No new declassified intelligence operation or inspector-general finding was verified for inclusion in this run. This is an evidence gap, not evidence that no relevant activity exists. Intelligence coverage should be added only when supported by declassified records, statutory oversight reports, court filings or attributable official statements; allegations should remain explicitly labeled.</p>\n<h3>Markets and movement</h3><ul><li><strong>Rates:</strong> the policy rate is now 4.00–4.25%; borrowing costs depend on instrument, credit profile and market expectations.</li><li><strong>Energy:</strong> November supply contraction and December price volatility show why energy security cannot be inferred from price alone.</li><li><strong>Food:</strong> international commodity indices softened, while US grocery inflation remained positive in November.</li><li><strong>Trade:</strong> oil, fertilizer, grains and shipping are coupled through energy costs, logistics and weather exposure.</li></ul>\n<h3>Science frontier and technology</h3><p>No specific new scientific breakthrough met the verification threshold in the available source set today. The high-value research agenda remains the translation of AI and automation into reproducible productivity, safer clinical practice, lower material intensity and improved infrastructure reliability. For claims about AI-driven labor productivity, demand sector-level adoption data and causal studies; aggregate productivity statistics alone cannot identify AI's contribution.</p>\n<h3>Human systems, psychology and ethics</h3><p>Inflation is experienced through salient recurring purchases, not only aggregate indices. A household may notice grocery and housing costs even when gasoline prices fall. This can create a gap between official headline inflation and perceived financial pressure without either being irrational: they measure different baskets and time horizons.</p><p>Climate risk also has a distributional dimension. Households with savings, insurance, cooling, reliable transport and flexible work can adapt more easily to heat, flooding or food-price shocks. Resilience policy therefore includes public infrastructure, accessible risk information, affordable insurance, healthcare continuity and local skills—not only individual preparedness.</p>\n<h3>Future risks and opportunities</h3><ul><li><strong>El Niño impacts:</strong> track regional rainfall, heat, crop and reservoir indicators through Q1 2027; do not infer local outcomes from the global index.</li><li><strong>Energy infrastructure:</strong> track verified outages, loading volumes, inventories, refinery runs and insurance premiums.</li><li><strong>Inflation persistence:</strong> compare headline, core, shelter, food and services components rather than relying on one month.</li><li><strong>Food resilience:</strong> combine global commodity monitoring with domestic retail prices, input costs and local growing conditions.</li><li><strong>Technology and employment:</strong> measure job quality, wage gains, retraining outcomes and productivity by sector.</li></ul>\n<h3>Practical implications</h3><p><strong>Personal finances:</strong> distinguish temporary fuel-price relief from persistent shelter, grocery and service costs. Stress-test borrowing decisions against rates staying elevated; avoid extrapolating one CPI month.</p><p><strong>Career:</strong> build capabilities at the intersection of AI-assisted analysis, process automation, data quality, systems thinking and domain knowledge. Demonstrate measurable improvements in cycle time, error rates, cost and customer outcomes rather than simply listing AI tools.</p><p><strong>Community and land design:</strong> prioritize water budgeting, soil health, heat mitigation, diversified food production, energy efficiency and redundant essential systems. Climate adaptation should be designed around local watersheds and ecological processes.</p>\n<h3>Concept to learn: second-round effects</h3><p>A first-round shock is the direct impact—for example, an oil supply interruption. Second-round effects occur as the shock moves through transport, fertilizer, food processing, wages, inflation expectations and monetary policy. They can outlast the original disruption. Systems analysis is strongest when it maps these propagation channels and their time lags.</p>\n<h3>Socratic question</h3><div class=\"callout\"><p>When an economy reports improving headline inflation while essential household categories remain expensive, what should policymakers optimize: the aggregate index, the distribution of burdens, or the capacity of households to adapt?</p></div>\n<h3>Carry-forward questions</h3><ul><li>Does the strong El Niño persist through January–March 2027 as NOAA currently expects?</li><li>Do the next US PPI and import-price releases confirm or challenge the November CPI signal?</li><li>Does oil supply recover in December, or do infrastructure and maritime disruptions persist?</li><li>Do lower international food commodity prices translate into lower domestic retail food inflation?</li><li>What regional crop, reservoir and heat indicators show the clearest El Niño effects?</li></ul>\n<h3>Forecast review</h3><p><strong>Open forecast:</strong> NOAA's December outlook implies a greater-than-81% probability that El Niño conditions persist through January–March 2027. We are recording this as a testable forecast and will compare the outcome with NOAA's subsequent diagnostic. No existing ledger forecasts were due for assessment.</p>\n<div class=\"source-note\"><strong>Evidence note:</strong> Sources below are direct institutional releases and data pages. This edition is marked PARTIALLY VERIFIED because it covers the principal climate, US macroeconomic, oil and food signals but does not establish a complete global scan across all 12 domains or a fresh intelligence/declassified-record update.</div>",
+      "sources": [
+        {
+          "title": "ENSO Diagnostic Discussion — 10 December 2026",
+          "publisher": "NOAA Climate Prediction Center",
+          "publishedAt": "2026-12-10",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+          "evidenceType": "VERIFIED FACT — official climate diagnostic"
+        },
+        {
+          "title": "Global Seasonal Climate Update: December 2026–February 2027",
+          "publisher": "World Meteorological Organization",
+          "publishedAt": "2026-12-03",
+          "url": "https://public.wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+          "evidenceType": "VERIFIED FACT — official seasonal outlook"
+        },
+        {
+          "title": "Consumer Price Index — November 2026",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "publishedAt": "2026-12-10",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "evidenceType": "VERIFIED FACT — official statistical release"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "publishedAt": "2026-12-09",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "evidenceType": "VERIFIED FACT — official policy statement"
+        },
+        {
+          "title": "Oil Market Report — December 2026",
+          "publisher": "International Energy Agency",
+          "publishedAt": "2026-12-11",
+          "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+          "evidenceType": "VERIFIED FACT — official market assessment and forecast"
+        },
+        {
+          "title": "FAO Food Price Index — December 2026 release",
+          "publisher": "Food and Agriculture Organization of the United Nations",
+          "publishedAt": "2026-12-04",
+          "url": "https://www.fao.org/worldfoodsituation/foodpricesindex",
+          "evidenceType": "VERIFIED FACT — official commodity price index"
+        },
+        {
+          "title": "December 2026 FOMC meeting and projections",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "publishedAt": "2026-12-09",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+          "evidenceType": "VERIFIED FACT — official meeting materials"
+        },
+        {
+          "title": "BLS Schedule of Selected Releases — December 2026",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "publishedAt": "2026-12-07",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+          "evidenceType": "VERIFIED FACT — official release calendar"
+        }
+      ],
+      "forecastIds": [
+        "enso-persistence-2027q1"
+      ]
+    },
     {
       "id": "2026-12-09",
       "date": "2026-12-09",
