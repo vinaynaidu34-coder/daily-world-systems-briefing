@@ -1,5 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10",
-  "forecasts": []
+  "updatedAt": "2026-12-11",
+  "forecasts": [
+    {
+      "id": "enso-persistence-2027q1",
+      "claim": "El Niño conditions persist through January–March 2027, consistent with NOAA's December 2026 outlook.",
+      "metric": "NOAA CPC ENSO diagnostic continues to classify ENSO as El Niño for the January–March 2027 season; assess using NOAA's published Niño-3.4/ONI diagnostic and advisory.",
+      "targetDate": "2027-03-31",
+      "confidence": "High (NOAA stated >81% probability)",
+      "originReportId": "2026-12-11",
+      "createdAt": "2026-12-11",
+      "status": "OPEN",
+      "checkpoints": [
+        {
+          "date": "2026-12-11",
+          "note": "Baseline: NOAA 10 Dec 2026 diagnostic says strong-to-very-strong El Niño likely through Jan–Mar 2027, probability greater than 81%; November Niño-3.4 +2.3°C."
+        }
+      ]
+    }
+  ]
 }
