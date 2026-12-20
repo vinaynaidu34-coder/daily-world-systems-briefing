@@ -1,0 +1,27 @@
+---
+description: Mandatory engineering workflow for Cursor agents in this repository.
+alwaysApply: true
+---
+
+# Engineering contract
+
+Read and follow the repository root `AGENTS.md` before implementation. These rules apply to every coding task.
+
+## Before coding
+- Inspect the relevant source, project structure, manifests, lockfiles, dependencies, scripts, existing conventions, and tests.
+- Present a plan before writing implementation code. Include exact files to change, data structures/contracts, edge cases, risks, and test/validation commands.
+- Obtain user approval before material architectural changes or when a requirement is ambiguous in a way that affects correctness.
+- Verify library APIs and versions from project dependencies and existing usage. Never invent APIs or silently assume requirements.
+
+## Implementation constraints
+- Make the smallest complete, task-scoped diff. No unrelated refactors, broad rewrites, or unapproved dependency changes.
+- No TODO/FIXME stubs, empty functions, placeholders, fabricated integrations, or mock data in production paths. Synthetic fixtures belong only in isolated tests.
+- Preserve existing architecture, user data, source attribution, provenance, accessibility, licensing, and deployment constraints.
+- Follow existing language conventions. TypeScript must remain strict and must not use `any`; use `unknown` and narrow it safely. Do not migrate JavaScript to TypeScript unless requested.
+- Validate external inputs and handle expected errors explicitly. Never use empty catch blocks or swallow exceptions.
+
+## Verification
+- Add or update tests for every new behavior and bug fix, using the project's existing test stack.
+- Run relevant tests and available lint, typecheck, build, and runtime checks. Do not weaken tests to get a passing result.
+- Inspect the final diff for scope creep, regressions, secrets, generated files, and accidental data loss.
+- Report changed files, exact checks and their results, known limitations, and checks not run. Never claim a test, deployment, or integration succeeded without evidence.
