@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "forecasts": [
     {
       "id": "enso-persistence-2027q1",
@@ -23,6 +23,10 @@
         {
           "date": "2026-12-21",
           "note": "Review: latest audited WMO seasonal outlook (3 Dec) retains near-100% probability through March 2027; NOAA CPC diagnostic (10 Dec) gives >81% probability through January–March. No newer authoritative ENSO diagnostic found in today's audit; target has not elapsed, so forecast remains OPEN. Sources: https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027 ; https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+        },
+        {
+          "date": "2026-12-28",
+          "note": "Review: WMO's 3 Dec seasonal outlook remains the latest cited authoritative ENSO forecast in this audit and continues to support El Niño through March 2027. Target period has not elapsed; forecast remains OPEN. No new independent forecast added. Source: https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
         }
       ]
     }
