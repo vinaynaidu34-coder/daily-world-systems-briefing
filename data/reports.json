@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T12:05:00-05:00",
+  "updatedAt": "2026-12-31T12:07:00-05:00",
   "reports": [
     {
       "id": "2026-12-31",
       "date": "2026-12-31",
-      "theme": "philosophy-history-indigenous-knowledge-alternative-systems",
-      "themeLabel": "Philosophy, history, indigenous knowledge & alternative systems",
+      "theme": "earth-agriculture-food-trade",
+      "themeLabel": "Earth, agriculture, food & trade",
       "title": "Year-end systems review: energy security, AI infrastructure, conflict and social resilience",
       "readingTime": 14,
       "statusLabel": "PARTIALLY VERIFIED",
