@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "forecasts": [
     {
       "id": "enso-persistence-2027q1",
@@ -27,6 +27,10 @@
         {
           "date": "2026-12-28",
           "note": "Review: WMO's 3 Dec seasonal outlook remains the latest cited authoritative ENSO forecast in this audit and continues to support El Niño through March 2027. Target period has not elapsed; forecast remains OPEN. No new independent forecast added. Source: https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Review: WMO Global Seasonal Climate Update published 22 Dec 2026 forecasts continued strong El Niño through January–March 2027, entering decay phase; JFM Niño 3.4 seasonal mean forecast near +3.3°C (±0.6°C), with January peak near +3.7°C. This independently supports the existing forecast. Target date 31 Mar 2027 has not elapsed; status remains OPEN. Source: https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027"
         }
       ]
     }
